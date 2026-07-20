@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Forecast App</title>
+   <meta
+  name="description"
+  content="A responsive weather forecast web application built using HTML5, CSS3, JavaScript, and OpenWeather API to display real-time weather information."
+>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">🌦 Weather Forecast App</p>
+          <h1>Real-Time Weather Forecast at Your Fingertips</h1>
+          <p class="subtitle">
+            Stay updated with accurate and real-time weather information for cities around the world. Search any location to instantly view temperature, weather conditions, humidity, wind speed, atmospheric pressure, visibility, and sunrise &amp; sunset details through a modern and responsive interface.
+          </p>
+        </div>
+        <button id="themeToggle" class="icon-button" aria-label="Toggle theme">🌙</button>
+      </header>
+
+      <section class="search-panel">
+        <form id="searchForm" class="search-form">
+          <input id="cityInput" type="text" placeholder="Search for any city..." autocomplete="off" />
+          <button type="submit" class="primary-button">Search</button>
+          <button type="button" id="locateButton" class="secondary-button">📍 Use my location</button>
+        </form>
+        <p class="helper-text">Search any city to view real-time weather information.</p>
+      </section>
+
+      <section id="loading" class="loading hidden" aria-live="polite">
+        <div class="spinner"></div>
+        <p>Fetching latest weather information...</p>
+      </section>
+
+      <section id="errorMessage" class="error-card hidden" aria-live="assertive"></section>
+
+      <section class="weather-card hidden" id="weatherCard">
+        <div class="weather-main">
+          <div>
+            <p id="cityName" class="city-name"></p>
+            <p id="countryName" class="country-name"></p>
+            <h2 id="temperature" class="temperature"></h2>
+            <p id="description" class="description"></p>
+            <p id="dateText" class="date-text"></p>
+          </div>
+          <div class="weather-icon-wrap">
+            <img id="weatherIcon" alt="Weather icon" />
+          </div>
+        </div>
+
+        <div class="details-grid">
+          <article class="detail-card">
+            <span>Humidity</span>
+            <strong id="humidity"></strong>
+          </article>
+          <article class="detail-card">
+            <span>Wind Speed</span>
+            <strong id="windSpeed"></strong>
+          </article>
+          <article class="detail-card">
+            <span>Feels Like</span>
+            <strong id="feelsLike"></strong>
+          </article>
+          <article class="detail-card">
+            <span>Pressure</span>
+            <strong id="pressure"></strong>
+          </article>
+          <article class="detail-card">
+            <span>Visibility</span>
+            <strong id="visibility"></strong>
+          </article>
+          <article class="detail-card">
+            <span>Sunrise</span>
+            <strong id="sunrise"></strong>
+          </article>
+          <article class="detail-card">
+            <span>Sunset</span>
+            <strong id="sunset"></strong>
+          </article>
+        </div>
+      </section>
+
+      <main class="content-grid">
+        <section class="content-card">
+          <h2>About This Project</h2>
+          <p>
+            The Weather Forecast App is a responsive web application developed using HTML5, CSS3, and JavaScript. It integrates the OpenWeather API to provide accurate and real-time weather information for cities worldwide. The application offers a clean, intuitive, and user-friendly interface while demonstrating API integration, asynchronous JavaScript, and responsive web design.
+          </p>
+        </section>
+
+        <section class="content-card">
+          <h2>Key Features</h2>
+          <ul>
+            <li>Search weather by city name</li>
+            <li>Display current temperature</li>
+            <li>Weather condition with dynamic icon</li>
+            <li>Real-time weather updates</li>
+            <li>Humidity information</li>
+            <li>Wind speed details</li>
+            <li>Feels Like temperature</li>
+            <li>Atmospheric pressure</li>
+            <li>Visibility information</li>
+            <li>Sunrise and sunset timings</li>
+            <li>Loading animation while fetching data</li>
+            <li>Error handling for invalid city names</li>
+            <li>Fully responsive design</li>
+            <li>Clean and modern user interface</li>
+          </ul>
+        </section>
+
+        <section class="content-card">
+    <h2>Technologies Used</h2>
+
+    <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript (ES6)</li>
+        <li>OpenWeather API</li>
+        <li>Visual Studio Code</li>
+        <li>Git</li>
+        <li>GitHub</li>
+        <li>GitHub Pages</li>
+    </ul>
+</section>
+
+        <section class="content-card">
+    <h2>Future Enhancements</h2>
+
+    <ul>
+        <li>Five-Day Weather Forecast</li>
+        <li>Hourly Weather Updates</li>
+        <li>Current Location Weather</li>
+        <li>Dark Mode</li>
+        <li>Favorite Cities</li>
+        <li>Recent Search History</li>
+        <li>Temperature Unit Converter (°C / °F)</li>
+        <li>Dynamic Background Based on Weather</li>
+        <li>Weather Alerts</li>
+        <li>Air Quality Index</li>
+    </ul>
+</section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <p>Designed & Developed as a Frontend Web Development Project.</p>
+      <p>Powered by OpenWeather API.</p>
+      <p>© 2026 All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
